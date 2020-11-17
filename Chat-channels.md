@@ -10,5 +10,5 @@ You can send messages in shout using `/s`. Shout is like local but with a larger
 # Whisper
 You can send messages in whisper using `/w`. Whisper too is like local but this time with a smaller range! Ideal to share the T!
 
-# Emotes (`/me`)
+# Emotes
 You can emote a specific action using `/me [emote]`, alternatively you can use the local chat.
